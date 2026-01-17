@@ -1,1 +1,35 @@
 @import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-lime: #edff66;
+  --color-lavender: #dfdff0;
+  --color-gray: #6b7280;
+  --color-purple: #5724ff;
+
+  /* Text */
+  --color-primary-text: var(--color-lavender);
+  --color-secondary-text: var(--color-black);
+
+  /* Backgrounds */
+  --color-primary-bg: var(--color-black);
+  --color-secondary-bg: var(--color-lavender);
+}
+
+@layer utilities {
+  .page {
+    --content-side-padding: 1rem;
+
+    & .section-padding {
+      padding-inline: var(--content-side-padding);
+    }
+
+    @media (min-width: 48rem) {
+      --content-side-padding: 2rem;
+    }
+
+    @media (min-width: 64rem) {
+      --content-side-padding: 3.5rem;
+    }
+  }
+}
